@@ -1,0 +1,13 @@
+{
+  "name": "craftora-backend",
+  "version": "1.0.0",
+  "description": "Minimal Express backend for Craftora (CS3014 Phase 4) — file-based storage, no external database required.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

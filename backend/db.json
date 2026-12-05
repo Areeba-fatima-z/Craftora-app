@@ -1,0 +1,176 @@
+{
+  "users": [
+    {
+      "id": "demo-buyer",
+      "name": "Hira Khan",
+      "contact": "demo-buyer",
+      "role": "buyer",
+      "salt": "",
+      "hash": ""
+    },
+    {
+      "id": "demo-seller",
+      "name": "Hamda Fatima",
+      "contact": "demo-seller",
+      "role": "seller",
+      "salt": "",
+      "hash": ""
+    },
+    {
+      "id": "user-e935b0c6",
+      "name": "Areeba",
+      "contact": "areeba@gmail.com",
+      "role": "buyer",
+      "salt": "b5cc13d0ba1a1c08f51d15363191de0b",
+      "hash": "43368cc6408e07e1d78e374572e42dcc5cc2cf2a82c8c1247b6c8d8f162cde93636b36592e3191e2b03566167836586ea98aa6e0466db2ceb29109199c54ad91"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Classic Ring Set",
+      "category": "jewelry",
+      "price": 850,
+      "stock": 25,
+      "rating": 4.5,
+      "reviews": 12,
+      "icon": "💍",
+      "description": "Handcrafted with care, this set of three stackable rings blends timeless elegance with everyday wear. Each ring is individually shaped from brass and finished with a delicate gold-tone plating.",
+      "sellerId": "demo-seller",
+      "sellerName": "Hamda Fatima"
+    },
+    {
+      "id": "p4",
+      "name": "Earrings Floral",
+      "category": "jewelry",
+      "price": 450,
+      "stock": 30,
+      "rating": 4.4,
+      "reviews": 18,
+      "icon": "🌺",
+      "description": "Floral earrings made with beaded detailing, lightweight enough for all-day wear.",
+      "sellerId": "demo-seller",
+      "sellerName": "Hamda Fatima"
+    },
+    {
+      "id": "p5",
+      "name": "Crochet Sweater",
+      "category": "crochet",
+      "price": 1600,
+      "stock": 8,
+      "rating": 4,
+      "reviews": 15,
+      "icon": "🧶",
+      "description": "A warm, hand-crocheted sweater made in small batches. Each piece carries small natural variations that make it one of a kind.",
+      "sellerId": "demo-seller",
+      "sellerName": "Hamda Fatima"
+    },
+    {
+      "id": "p6",
+      "name": "Vanilla Bean Cake",
+      "category": "bakery",
+      "price": 1800,
+      "stock": 4,
+      "rating": 4.8,
+      "reviews": 22,
+      "icon": "🎂",
+      "description": "A soft vanilla bean sponge cake with fresh cream frosting, baked to order using real vanilla pods.",
+      "sellerId": "demo-seller",
+      "sellerName": "Hamda Fatima"
+    },
+    {
+      "id": "p7",
+      "name": "Macrame Wall Hanging",
+      "category": "decor",
+      "price": 1200,
+      "stock": 6,
+      "rating": 4.6,
+      "reviews": 9,
+      "icon": "🏡",
+      "description": "A hand-knotted macrame wall hanging woven from natural cotton cord, perfect for adding texture to any room.",
+      "sellerId": "demo-seller",
+      "sellerName": "Hamda Fatima"
+    },
+    {
+      "id": "p-7ae22d0a",
+      "name": "Cake",
+      "category": "bakery",
+      "price": 1000,
+      "stock": 6,
+      "description": "Cake",
+      "icon": "🎂",
+      "rating": 0,
+      "reviews": 0,
+      "sellerId": "demo-seller",
+      "sellerName": "Hamda Fatima"
+    }
+  ],
+  "orders": [
+    {
+      "id": "CR-0001",
+      "buyerId": "demo-buyer",
+      "buyerName": "Hira Khan",
+      "items": [
+        {
+          "productId": "p7",
+          "name": "Macrame Wall Hanging",
+          "price": 1200,
+          "icon": "🏡",
+          "qty": 1,
+          "sellerId": "demo-seller"
+        }
+      ],
+      "address": "P-111, Model Town, Lahore",
+      "paymentMethod": "Cash on Delivery (COD)",
+      "deliveryFee": 250,
+      "total": 1450,
+      "status": "Delivered",
+      "statusIndex": 5,
+      "date": "2026-11-20T10:00:00.000Z"
+    },
+    {
+      "id": "CR-DD184908",
+      "buyerId": "user-e935b0c6",
+      "buyerName": "Areeba",
+      "items": [
+        {
+          "productId": "p1",
+          "name": "Classic Ring Set",
+          "price": 850,
+          "icon": "💍",
+          "qty": 1,
+          "sellerId": "demo-seller"
+        }
+      ],
+      "address": "P-111, Model Town, Lahore",
+      "paymentMethod": "Cash on Delivery (COD)",
+      "deliveryFee": 250,
+      "total": 1100,
+      "status": "Confirmed",
+      "statusIndex": 1,
+      "date": "2026-12-05T18:29:10.355Z"
+    },
+    {
+      "id": "CR-81D5D098",
+      "buyerId": "demo-buyer",
+      "buyerName": "Hira Khan",
+      "items": [
+        {
+          "productId": "p-7ae22d0a",
+          "name": "Cake",
+          "price": 1000,
+          "icon": "🎂",
+          "qty": 1,
+          "sellerId": "demo-seller"
+        }
+      ],
+      "address": "P-111, Model Town, Lahore",
+      "paymentMethod": "Cash on Delivery (COD)",
+      "deliveryFee": 250,
+      "total": 1250,
+      "status": "Confirmed",
+      "statusIndex": 1,
+      "date": "2026-12-05T18:30:18.602Z"
+    }
+  ]
+}
